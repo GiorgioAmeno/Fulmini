@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#05060b">
+<title>Messaggi nel Temporale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="storm-page">
+<canvas id="lightning"></canvas>
+<div class="rain"></div>
+<div class="vignette"></div>
+
+<main class="content">
+  <section class="message-card">
+    <div class="eyebrow">ARCHIVIO</div>
+    <div id="message" class="message" aria-live="polite"></div>
+
+    <div class="counter" id="counter">1 / 5</div>
+    <div class="navigation">
+      <button id="prev" class="nav-btn" aria-label="Messaggio precedente">‹</button>
+      <button id="next" class="nav-btn" aria-label="Messaggio successivo">›</button>
+    </div>
+
+    <details class="message-list">
+      <summary>Apri elenco messaggi</summary>
+      <div id="messageList"></div>
+    </details>
+  </section>
+
+  <section class="access-card">
+    <div class="eyebrow">ACCESSO RISERVATO</div>
+    <h1>La prossima pagina</h1>
+    <p>Inserisci la password per continuare.</p>
+    <form id="loginForm">
+      <input id="password" type="password" placeholder="Password" autocomplete="off" required>
+      <button type="submit" class="access-btn">ENTRA</button>
+    </form>
+    <div id="error" class="error" role="alert"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
